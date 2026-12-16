@@ -28,6 +28,7 @@ NAV = [
     ("codes-triche.html", "Codes de triche"),
     ("collection.html", "Objets à collectionner"),
     ("secrets.html", "Secrets"),
+    ("peche.html", "Pêche"),
     ("carte.html", "Carte"),
     ("ssd-ps5.html", "Place sur PS5"),
     ("problemes.html", "Problèmes & solutions"),
